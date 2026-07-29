@@ -1,6 +1,5 @@
 <Themes>
   <Theme Name="Darkwash" GUID="{2242808f-17a8-4072-b7ed-9659e403ec90}" FallbackId="{1ded0138-47ce-435e-84ef-9ec1f439b749}">
-
     <Category Name="Shell" GUID="{73708ded-2d56-4aad-b8eb-73b20d3f4bff}">
       <Color Name="AccentFillDefault">
         <Background Type="CT_RAW" Source="FF42257B"/>
@@ -127,7 +126,7 @@
         <Foreground Type="CT_RAW" Source="FFEDEAF3"/>
       </Color>
       <Color Name="Selected Text">
-        <Background Type="CT_RAW" Source="90231D38"/>
+        <Background Type="CT_RAW" Source="B6231D38"/>
         <Foreground Type="CT_AUTOMATIC" Source="00000000"/>
       </Color>
       <Color Name="Inactive Selected Text">
@@ -166,10 +165,10 @@
         <Foreground Type="CT_RAW" Source="FFCDC8D8"/>
       </Color>
       <Color Name="String">
-        <Foreground Type="CT_RAW" Source="FFD69D85"/>
+        <Foreground Type="CT_RAW" Source="FFD18BB2"/>
       </Color>
       <Color Name="String(C# @ Verbatim)">
-        <Foreground Type="CT_RAW" Source="FFD69D85"/>
+        <Foreground Type="CT_RAW" Source="FFD18BB2"/>
       </Color>
       <Color Name="Number">
         <Foreground Type="CT_RAW" Source="FFDF6AE7"/>
@@ -287,6 +286,46 @@
         <Foreground Type="CT_RAW" Source="FFD18BB2"/>
       </Color>
     </Category>
-    
+
+    <Category Name="Roslyn Text Editor MEF Items" GUID="{75a05685-00a8-4ded-bae5-e7a50bfa929a}">
+      <Color Name="class name">
+        <Foreground Type="CT_RAW" Source="FFFFA171"/>
+      </Color>
+      <Color Name="record class name">
+        <Foreground Type="CT_RAW" Source="FFFFA171"/>
+      </Color>
+
+      <Color Name="struct name">
+        <Foreground Type="CT_RAW" Source="FF4EC962"/>
+      </Color>
+      <Color Name="record struct name">
+        <Foreground Type="CT_RAW" Source="FF4EC962"/>
+      </Color>
+
+      <Color Name="delegate name">
+        <Foreground Type="CT_RAW" Source="FFFF779C"/>
+      </Color>
+
+      <Color Name="enum name">
+        <Foreground Type="CT_RAW" Source="FF9ED9A7"/>
+      </Color>
+
+      <Color Name="method name">
+        <Foreground Type="CT_RAW" Source="FFFFCF5C"/>
+      </Color>
+      <Color Name="extension method name">
+        <Foreground Type="CT_RAW" Source="FFFFCF5C"/>
+      </Color>
+
+      <Color Name="identifier">
+        <Foreground Type="CT_RAW" Source="FFDDB2EB"/>
+      </Color>
+      <Color Name="local name">
+        <Foreground Type="CT_RAW" Source="FFDDB2EB"/>
+      </Color>
+      <Color Name="parameter name">
+        <Foreground Type="CT_RAW" Source="FFDDB2EB"/>
+      </Color>
+    </Category>
   </Theme>
 </Themes>
