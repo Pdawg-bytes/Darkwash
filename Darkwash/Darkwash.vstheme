@@ -126,7 +126,7 @@
         <Foreground Type="CT_RAW" Source="FFEDEAF3"/>
       </Color>
       <Color Name="Selected Text">
-        <Background Type="CT_RAW" Source="B6231D38"/>
+        <Background Type="CT_RAW" Source="B64A1385"/>
         <Foreground Type="CT_AUTOMATIC" Source="00000000"/>
       </Color>
       <Color Name="Inactive Selected Text">
